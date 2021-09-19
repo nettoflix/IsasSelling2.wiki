@@ -2,7 +2,7 @@
 Aqui darei uma breve introdução ao aplicativo, mostrando algumas das suas funcionalidades. Se há o interesse em checar pessoalmente, o download do APK atual está disponível em "Releases".  
 
 O ideia do aplicativo é controlar as dívidas pendentes dos clientes sobre os produtos comprados, como se fosse um controle de gastos inverso, pois o valor que cada cliente deve é o que temos para receber.
-Essa versão foi desenvolvida especificamente para controlar as vendas de cosméticos da minha mãe, mas pode ser facilmente convertido em um aplicativo de controle de gastos genérico 
+Essa versão foi desenvolvida especificamente para controlar as vendas de cosméticos da minha mãe, mas pode ser facilmente convertido em um aplicativo de controle de gastos genérico  
 Cada cliente possuirá um perfil, no qual é contido uma lista que mostra os produtos comprados, contendo a informação do valor e quantidade. No perfil, também é possível gerenciar as parcelas de pagamento, que quando pagas, modificam a dívida pendente. A soma da dívida de todos os clientes é mostrada na pagina inicial, e é o total que temos para receber 
 ## Página Inicial  
 ![home](https://user-images.githubusercontent.com/74129474/133942383-bf4ffb44-f334-4acf-8273-1654b859f1a5.png)  
